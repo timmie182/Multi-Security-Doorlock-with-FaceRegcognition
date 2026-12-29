@@ -1,0 +1,9 @@
+#pragma once
+// Copy this file to cloud_config.h and fill in your own credentials.
+// Do NOT commit cloud_config.h to git.
+
+#define WIFI_SSID     "YOUR_WIFI_SSID"
+#define WIFI_PASSWORD "YOUR_WIFI_PASSWORD"
+#define SB_URL        "https://YOUR_PROJECT_REF.supabase.co"
+#define SB_KEY        "YOUR_SUPABASE_PUBLISHABLE_KEY"
+#define DEVICE_TOKEN  "YOUR_64_CHAR_DEVICE_TOKEN"

@@ -1,0 +1,22 @@
+# Build artifacts
+build/
+*.o
+*.elf
+*.bin
+*.map
+SmartDoorLock.zip
+
+# ESP-IDF managed dependencies & local configs
+managed_components/
+sdkconfig
+sdkconfig.old
+sdkconfig.backup
+
+# Local secrets & personal data
+main/cloud_config.h
+faces/
+
+# IDE / editor files
+.vscode/
+.clangd
+.DS_Store
